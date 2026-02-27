@@ -11,8 +11,8 @@ const Home = () => {
       
       {/* Hero Section */}
       <section className="flex flex-col items-center text-center px-6 py-20">
-        <h1 className="text-5xl md:text-6xl font-extrabold mb-6">
-          AI-Based Internship <span className="text-blue-400">Recommendation System</span>
+        <h1 className="text-5xl md:text-6xl font-semibold mb-6">
+          Internship Recommendation System 
         </h1>
         <p className="text-lg md:text-xl max-w-3xl text-blue-100 mb-8">
           An intelligent platform designed to connect students with the most suitable 

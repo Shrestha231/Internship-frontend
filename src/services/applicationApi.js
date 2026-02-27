@@ -24,3 +24,6 @@ export const updateApplicationStatus = (applicationId, status) => {
 export const createInternship = (data) => {
   return api.post("/internships", data);
 };
+export const getAllInternships = () => {
+  return api.get("/internships");
+};

@@ -101,6 +101,7 @@ import { Routes, Route } from "react-router-dom";
 import Home from "../pages/Home";
 import About from "../pages/About";
 import Contact from "../pages/Contact";
+import MyInternships from "../features/admin/MyInternships";
 
 import Login from "../features/auth/Login";
 import Register from "../features/auth/Register";
@@ -154,6 +155,7 @@ export default function AppRoutes() {
         <Route path="/student/dashboard" element={<StudentDashboard />} />
         <Route path="/student/applications" element={<MyApplications />} />
         <Route path="/student/profile/view" element={<ViewProfile />} />
+
       </Route>
 
       {/* ADMIN APP */}
@@ -167,6 +169,9 @@ export default function AppRoutes() {
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
         <Route path="/admin/applications" element={<Applications />} />
         <Route path="/admin/internships/add" element={<AddInternship />} />
+        <Route path="/admin/internships"
+  element={<MyInternships />}
+/>
       </Route>
 
       <Route path="*" element={<NotFound />} />

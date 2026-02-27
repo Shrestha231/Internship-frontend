@@ -17,7 +17,7 @@ export default function PublicNavbar() {
       <div className="flex justify-between items-center">
         {/* Logo */}
         <h1 className="text-xl font-bold text-blue-600">
-          PMIS
+          Intern Mitra
         </h1>
 
         {/* Desktop Menu */}
